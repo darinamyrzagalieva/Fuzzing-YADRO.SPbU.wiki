@@ -2,8 +2,8 @@ Welcome to the Fuzzing-YADRO wiki!
 
 **Team “заполнить”:**
 
-[имя 1](https://github.com/PetrMinkin) - team lead    
-[имя 2](ссылка)  
+[Петр](https://github.com/PetrMinkin) 
+[Мирон](https://github.com/mern4k)  
 [имя 3](ссылка)  
 [имя 4](ссылка)  
 
